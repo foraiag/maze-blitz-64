@@ -1,4 +1,4 @@
-"""64-Maze Blitz solver: fewest 4-directional steps from S to E per maze.
+"""64-Maze Blitz solver (revised): fewest 4-directional steps from S to E per maze.
 
 Reads the batch from the only file in /input (<id>.in) and writes one
 answer per line to /output/<id>.out.  If /input is absent (local use),
